@@ -1,6 +1,8 @@
 # My Hyprland
 My configurations for Hyprland and Ricing on my ArchLinux (btw)
 
+##Obs: I'll update this README.md and screenshots ASAP
+
 # GTK Settings
 - Cursor = Future-dark
 - System Theme = Moe-Dark
