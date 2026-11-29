@@ -8,8 +8,8 @@
       "left": 2
     },
     "color": {
-      "1": "red",
-      "2": "light_red" //It's darker actualy
+      "1": "#850000",
+      "2": "#690000"
     }
   },
   "display": {
@@ -36,17 +36,17 @@
     {
       "type": "cpu",
       "key": "",
-      "keyColor": "black"
+      "keyColor": "white"
     },
     {
       "type": "gpu",
       "key": "󰢮",
-      "keyColor": "black"
+      "keyColor": "white"
     },
     {
       "type": "memory",
       "key": "",
-      "keyColor": "black",
+      "keyColor": "white",
       "format":
         "{percentage-bar} {used} \/ {total}",
         "percent": {
@@ -56,7 +56,7 @@
     {
       "type": "disk",
       "key": "",
-      "keyColor": "black",
+      "keyColor": "white",
       "format":
         "{size-percentage-bar} {size-used} / {size-total} [{filesystem}]",
         "percent": {
@@ -66,7 +66,7 @@
     {
       "type": "battery",
       "key": "",
-      "keyColor": "black"
+      "keyColor": "white"
     },
     {
       "type": "custom",
@@ -80,37 +80,37 @@
     {
       "type": "os",
       "key": "",
-      "keyColor": "black"
+      "keyColor": "white"
     },
     {
       "type": "kernel",
       "key": "",
-      "keyColor": "black"
+      "keyColor": "white"
     },
     {
     "type": "terminal",
     "key": "",
-    "keyColor": "black"
+    "keyColor": "white"
     },
     {
       "type": "shell",
       "key": "",
-      "keyColor": "black"
+      "keyColor": "white"
     },
     {
       "type": "packages",
       "key": "",
-      "keyColor": "black"
+      "keyColor": "white"
     },
     {
     "type": "wm",
     "key": "",
-    "keyColor": "black"
+    "keyColor": "white"
     },
     {
       "type": "command",
       "key": "",
-      "keyColor": "black",
+      "keyColor": "white",
       "text": "birth_install=$(stat -c %W /); current=$(date +%s); days_difference=$(( (current - birth_install) / 86400 )); echo $days_difference days"
     },
     {
@@ -125,22 +125,22 @@
     {
       "type":"cursor",
       "key": "󰇀",
-      "keyColor": "black"
+      "keyColor": "white"
     },
     {
       "type":"font",
       "key": "",
-      "keyColor": "black"
+      "keyColor": "white"
     },
     {
       "type":"terminalfont",
       "key": "",
-      "keyColor": "black"
+      "keyColor": "white"
     },
     {
       "type":"uptime",
       "key": "󱦟 ",
-      "keyColor": "black"
+      "keyColor": "white"
     },
     {
       "type": "custom",
