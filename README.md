@@ -18,7 +18,6 @@
 - Terminal Font = DepartureMono Nerd Font
 
 ## Screenshots:
-![Image1](https://github.com/KelvinNogueira-sudo/Dotfiles-Hyprland/blob/main/Screenshots/2026-08-20-144618_hyprshot.png)
-![Image2](https://github.com/KelvinNogueira-sudo/Dotfiles-Hyprland/blob/main/Screenshots/2026-08-20-143427_hyprshot.png)
-![Image3](https://github.com/KelvinNogueira-sudo/Dotfiles-Hyprland/blob/main/Screenshots/2026-08-20-130542_hyprshot.png)
-![Image4](https://github.com/KelvinNogueira-sudo/Dotfiles-Hyprland/blob/main/Screenshots/2026-08-20-143545_hyprshot.png)
+![Image1](https://github.com/kelvinNogueira/HyprCross/blob/main/Screenshots/screenshot_20261129_233852-region.png)
+![Image2](https://github.com/kelvinNogueira/HyprCross/blob/main/Screenshots/screenshot_20261129_234840-region.png)
+![Image3](https://github.com/kelvinNogueira/HyprCross/blob/main/Screenshots/screenshot_20261129_235027-region.png)
