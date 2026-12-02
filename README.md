@@ -10,12 +10,19 @@
 
 ## (showcase video wip)
 
-# GTK Settings
-- Cursor = Future-dark
-- System Theme = Moe-Dark
-- Icons Theme = Papirus-Dark
-- General Font = Fira Code Nerd Font
-- Terminal Font = DepartureMono Nerd Font
+
+| Component | |
+|---|---|
+| 🖱️ Cursor | `Future-dark` |
+| 🎑 System Theme | `Based on Current Wallpaper` |
+| 💾 Icons Theme | `Papirus-Dark` |
+| 🗛 Font | `Fira Code Nerd Font` |
+| 💻 Terminal | `Kitty` |
+| 🐚 Shell | `zsh` |
+| 🗛 Terminal Font | `DepartureMono Nerd Font` |
+| 📝 Editor | `VSCode` |
+| 🖼️ Wallpaper Manager| [skwd-wall](https://github.com/liixini/skwd-wall)|
+| 🔧 Noctalia Plugins| `Arch Updater` and `Hyprland Settings`|
 
 ## Screenshots:
 ![Image1](https://github.com/kelvinNogueira/HyprCross/blob/main/Screenshots/screenshot_20261129_233852-region.png)
